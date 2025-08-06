@@ -6,7 +6,7 @@ module "project_ec2" {
 
   ami_id         = "ami-08a6efd148b1f7504" # Example AMI ID
   instance_type  = "t2.micro"
-  key_name       = "terraform-linux"
+  key_name       = "terraform-linux"  #replace your key
   cidr           = "0.0.0.0/0"
 }
 
